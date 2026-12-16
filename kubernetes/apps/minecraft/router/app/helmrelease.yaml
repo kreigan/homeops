@@ -17,6 +17,7 @@ spec:
           reloader.stakater.com/auto: "true"
 
         pod:
+          automountServiceAccountToken: true
           securityContext:
             fsGroup: 2000
             fsGroupChangePolicy: "OnRootMismatch"
