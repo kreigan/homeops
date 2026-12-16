@@ -7,7 +7,7 @@ data:
   VERSION: 1.21.11
   MOD_PLATFORM: MODRINTH
   MODRINTH_LOADER: fabric
-  MODRINTH_MODPACK: /modpacks/kreigan-cozy-vanilla-1.21.11-1.0.0.mrpack
+  MODRINTH_MODPACK: /modpacks/kreigan-cozy-vanilla-1.21.11-1.2.0.mrpack
   MODRINTH_FORCE_SYNCHRONIZE: "true"
   # no idea why server loader excludes this by default so have to force it
   MODRINTH_FORCE_INCLUDE_FILES: |
@@ -20,7 +20,7 @@ data:
 
   MOTD: |
     Kreigan's Java server %VERSION%
-    running %MODPACK_NAME% 1.0.0
+    running %MODPACK_NAME% 1.2.0
 
   DIFFICULTY: NORMAL
   MODE: survival
