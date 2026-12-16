@@ -34,6 +34,12 @@ data:
 
   ALLOW_FLIGHT: "true"
   ENABLE_COMMAND_BLOCK: "true"
+  ENFORCE_SECURE_PROFILE: "false"
   MAX_PLAYERS: "5"
   NETWORK_COMPRESSION_THRESHOLD: "512"
+  PVP: "false"
   VIEW_DISTANCE: "10"
+
+  RCON_CMDS_STARTUP:  |-
+    gamerule players_sleeping_percentage 0
+    gamerule pvp false
