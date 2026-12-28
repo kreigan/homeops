@@ -73,9 +73,8 @@ spec:
         name: rcon
 
       data:
-        type: nfs
-        path: /volume1/cluster-data/minecraft/cozy-vanilla
-        server: nfs.int.kreigan.com
+        type: persistentVolumeClaim
+        existingClaim: minecraft-java-cozy-vanilla
 
       modpacks:
         type: nfs
