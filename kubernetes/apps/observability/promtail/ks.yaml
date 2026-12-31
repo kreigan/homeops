@@ -6,6 +6,7 @@ metadata:
   name: &appname promtail
   namespace: &namespace observability
 spec:
+  suspend: true
   targetNamespace: *namespace
   commonMetadata:
     labels:

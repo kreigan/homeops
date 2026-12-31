@@ -6,6 +6,7 @@ metadata:
   name: &appname maintainerr
   namespace: &namespace media
 spec:
+  suspend: true
   targetNamespace: *namespace
   commonMetadata:
     labels:

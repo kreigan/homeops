@@ -6,6 +6,7 @@ metadata:
   name: &appname plex-image-cleanup
   namespace: &namespace media
 spec:
+  suspend: true
   targetNamespace: *namespace
   commonMetadata:
     labels:

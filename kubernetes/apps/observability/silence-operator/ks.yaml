@@ -6,6 +6,7 @@ metadata:
   name: &appname silence-operator
   namespace: &namespace observability
 spec:
+  suspend: true
   targetNamespace: *namespace
   commonMetadata:
     labels:
@@ -27,6 +28,7 @@ metadata:
   name: &appname silence-operator-silences
   namespace: &namespace observability
 spec:
+  suspend: true
   targetNamespace: *namespace
   commonMetadata:
     labels:
