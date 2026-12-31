@@ -6,6 +6,7 @@ metadata:
   name: &appname cloudnative-pg-operator
   namespace: &namespace database
 spec:
+  suspend: true
   targetNamespace: *namespace
   commonMetadata:
     labels:
@@ -30,6 +31,7 @@ metadata:
   name: &appname cloudnative-pg-cluster
   namespace: &namespace database
 spec:
+  suspend: true
   targetNamespace: *namespace
   commonMetadata:
     labels:

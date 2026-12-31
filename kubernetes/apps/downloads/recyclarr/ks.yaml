@@ -6,6 +6,7 @@ metadata:
   name: &appname recyclarr
   namespace: &namespace downloads
 spec:
+  suspend: true
   targetNamespace: *namespace
   commonMetadata:
     labels:

@@ -6,6 +6,7 @@ metadata:
   name: &appname autobrr
   namespace: &namespace downloads
 spec:
+  suspend: true
   targetNamespace: *namespace
   commonMetadata:
     labels:
